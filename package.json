@@ -1,0 +1,21 @@
+{
+  "name": "shoppinglive-collector-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "화면 수집기 최소판 — 화면이 바뀌면 0을 내지 않고 멈추고 알린다",
+  "scripts": {
+    "build": "tsc",
+    "s1": "node dist/run.js 1",
+    "s2": "node dist/run.js 2",
+    "s3": "node dist/run.js 3",
+    "s4": "node dist/run.js 4",
+    "all": "node dist/run.js 1 2 3 4"
+  },
+  "devDependencies": {
+    "@types/node": "26.2.0",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}
