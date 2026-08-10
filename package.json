@@ -9,7 +9,8 @@
     "s2": "node dist/run.js 2",
     "s3": "node dist/run.js 3",
     "s4": "node dist/run.js 4",
-    "all": "node dist/run.js 1 2 3 4"
+    "all": "node dist/run.js 1 2 3 4",
+    "site:data": "node dist/build-site-data.js"
   },
   "devDependencies": {
     "@types/node": "26.2.0",

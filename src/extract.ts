@@ -19,9 +19,19 @@ export interface ExtractResult {
   records: Record<string, string | number>[];
 }
 
-/** 수집이 실패했다는 뜻. 값을 0으로 채우는 대신 이것을 던진다. */
+/**
+ * 수집이 실패했다는 뜻. 값을 0으로 채우는 대신 이것을 던진다.
+ *
+ * `detail` 은 고치는 사람이 볼 것이라 필드 이름이 들어간다.
+ * `missingHeaders` 는 운영자 화면에 그대로 띄울 수 있는 말이다 — 내부 이름을 화면에 내보내지 않는다.
+ */
 export class CollectionError extends Error {
-  constructor(readonly reason: string, readonly detail: string[], readonly fingerprint: Fingerprint) {
+  constructor(
+    readonly reason: string,
+    readonly detail: string[],
+    readonly fingerprint: Fingerprint,
+    readonly missingHeaders: string[] = []
+  ) {
     super(`${reason}: ${detail.join(', ')}`);
     this.name = 'CollectionError';
   }
@@ -51,10 +61,14 @@ export async function extract(page: Page, fields: FieldDef[]): Promise<ExtractRe
 
   const columnIndex: Record<string, number> = {};
   const missing: string[] = [];
+  const missingHeaders: string[] = [];
   for (const f of fields) {
     const idx = table.headers.findIndex((h) => f.headers.includes(h));
     if (idx === -1) {
-      if (f.required) missing.push(`${f.key}(찾은 이름: ${f.headers.join('|')})`);
+      if (f.required) {
+        missing.push(`${f.key}(찾은 이름: ${f.headers.join('|')})`);
+        missingHeaders.push(f.headers[0]);
+      }
       continue;
     }
     columnIndex[f.key] = idx;
@@ -64,7 +78,7 @@ export async function extract(page: Page, fields: FieldDef[]): Promise<ExtractRe
 
   // 여기가 이 데모의 핵심이다. 못 찾은 필수 열이 있으면 0 을 만들지 않고 멈춘다.
   if (missing.length > 0) {
-    throw new CollectionError('필수 열을 화면에서 찾지 못함', missing, fingerprint);
+    throw new CollectionError('필수 열을 화면에서 찾지 못함', missing, fingerprint, missingHeaders);
   }
 
   const records = table.rows.map((cells) => {

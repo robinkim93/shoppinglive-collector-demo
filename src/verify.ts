@@ -17,6 +17,7 @@ export interface Report {
   payment: number;
   /** 직전 회차 대비. 직전 회차가 없으면 null 이다. 0 으로 쓰지 않는다. */
   paymentChangeRate: number | null;
+  viewersChangeRate: number | null;
   state: '발송가능' | '보류';
   holdReason?: string;
 }
@@ -32,7 +33,9 @@ export function buildReports(storeKey: string, records: Record_[]): Report[] {
   return sorted.map((r, i) => {
     const prev = i > 0 ? sorted[i - 1] : null;
     const payment = Number(r.payment);
+    const viewers = Number(r.viewers);
     const changeRate = prev ? (payment - Number(prev.payment)) / Number(prev.payment) : null;
+    const viewersRate = prev ? (viewers - Number(prev.viewers)) / Number(prev.viewers) : null;
 
     const missing = 필수.filter((k) => r[k] === undefined || r[k] === '');
     let state: Report['state'] = '발송가능';
@@ -51,9 +54,10 @@ export function buildReports(storeKey: string, records: Record_[]): Report[] {
       broadcastId: String(r.broadcastId),
       name: String(r.name),
       startedAt: String(r.startedAt),
-      viewers: Number(r.viewers),
+      viewers,
       payment,
       paymentChangeRate: changeRate,
+      viewersChangeRate: viewersRate,
       state,
       holdReason,
     };
