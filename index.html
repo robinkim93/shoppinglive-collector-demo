@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수집·리포트 운영 콘솔 (데모)</title>
+<meta name="description" content="네이버 쇼핑라이브 방송 성과 수집·리포트 자동화 — 운영자 화면 축소판">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="banner" role="note">
+  제안용 데모입니다. 화면의 모든 수치는 <strong>수집기를 실제로 돌려 나온 값</strong>이며,
+  스토어·방송·금액은 지어낸 것입니다. 네이버 관리툴에는 접속하지 않았습니다.
+</div>
+
+<div class="shell">
+  <nav class="nav" aria-label="주요 화면">
+    <div class="nav-title">수집·리포트 콘솔</div>
+    <a href="#/collect"    data-route="collect">수집 현황</a>
+    <a href="#/broadcasts" data-route="broadcasts">방송</a>
+    <a href="#/reports"    data-route="reports">리포트</a>
+    <a href="#/alerts"     data-route="alerts">알림 이력</a>
+    <a href="#/recipients" data-route="recipients">브랜드·수신자</a>
+  </nav>
+
+  <main class="main" id="main">
+    <p class="loading">불러오는 중…</p>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

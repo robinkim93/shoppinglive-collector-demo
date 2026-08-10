@@ -1,0 +1,742 @@
+{
+  "generatedAt": "2026-08-10T03:38:33.686Z",
+  "summary": {
+    "storeCount": 10,
+    "okCount": 7,
+    "failCount": 3,
+    "broadcastCount": 30,
+    "holdCount": 2,
+    "rounds": 6
+  },
+  "stores": [
+    {
+      "key": "A",
+      "name": "라라뷰티",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:28.240Z",
+      "lastSuccessAt": "2026-08-10T03:38:28.240Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "B",
+      "name": "온담리빙",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:28.852Z",
+      "lastSuccessAt": "2026-08-10T03:38:28.852Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "C",
+      "name": "모아푸드",
+      "state": "실패",
+      "lastAttemptAt": "2026-08-10T03:38:29.431Z",
+      "lastSuccessAt": "2026-08-10T03:38:29.266Z",
+      "history": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "broadcastCount": 3,
+      "error": "화면 구조가 바뀌어 수집을 멈췄습니다",
+      "errorDetail": [
+        "방송ID",
+        "시작시각",
+        "시청자수",
+        "결제금액"
+      ]
+    },
+    {
+      "key": "D",
+      "name": "하루키친",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:30.056Z",
+      "lastSuccessAt": "2026-08-10T03:38:30.056Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "E",
+      "name": "소담패션",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:30.631Z",
+      "lastSuccessAt": "2026-08-10T03:38:30.631Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "F",
+      "name": "필라스포츠",
+      "state": "실패",
+      "lastAttemptAt": "2026-08-10T03:38:31.201Z",
+      "lastSuccessAt": "2026-08-10T03:38:31.035Z",
+      "history": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "broadcastCount": 3,
+      "error": "화면 구조가 바뀌어 수집을 멈췄습니다",
+      "errorDetail": [
+        "방송ID",
+        "시작시각",
+        "시청자수",
+        "결제금액"
+      ]
+    },
+    {
+      "key": "G",
+      "name": "두리펫",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:31.804Z",
+      "lastSuccessAt": "2026-08-10T03:38:31.804Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "H",
+      "name": "청담코스메틱",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:32.394Z",
+      "lastSuccessAt": "2026-08-10T03:38:32.394Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "I",
+      "name": "그린가든",
+      "state": "정상",
+      "lastAttemptAt": "2026-08-10T03:38:32.991Z",
+      "lastSuccessAt": "2026-08-10T03:38:32.991Z",
+      "history": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "broadcastCount": 3,
+      "error": null,
+      "errorDetail": []
+    },
+    {
+      "key": "J",
+      "name": "미담주얼리",
+      "state": "실패",
+      "lastAttemptAt": "2026-08-10T03:38:33.586Z",
+      "lastSuccessAt": "2026-08-10T03:38:33.426Z",
+      "history": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "broadcastCount": 3,
+      "error": "화면 구조가 바뀌어 수집을 멈췄습니다",
+      "errorDetail": [
+        "방송ID",
+        "시작시각",
+        "시청자수",
+        "결제금액"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "storeKey": "A",
+      "broadcastId": "LV-2401",
+      "name": "8월 신상 립 키트",
+      "startedAt": "2026-08-01 20:00",
+      "viewers": 1240,
+      "payment": 3180000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "라라뷰티",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "A",
+      "broadcastId": "LV-2402",
+      "name": "여름 쿨링 앰플",
+      "startedAt": "2026-08-04 20:00",
+      "viewers": 1310,
+      "payment": 3450000,
+      "paymentChangeRate": 0.08490566037735849,
+      "viewersChangeRate": 0.056451612903225805,
+      "state": "발송가능",
+      "storeName": "라라뷰티",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "A",
+      "broadcastId": "LV-2403",
+      "name": "수분 크림 앵콜",
+      "startedAt": "2026-08-07 20:00",
+      "viewers": 1180,
+      "payment": 240000,
+      "paymentChangeRate": -0.9304347826086956,
+      "viewersChangeRate": -0.09923664122137404,
+      "state": "보류",
+      "holdReason": "직전 회차 대비 결제금액 -93.0% (기준 -60%)",
+      "storeName": "라라뷰티",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "B",
+      "broadcastId": "OD-1150",
+      "name": "주방 정리함 기획전",
+      "startedAt": "2026-08-02 21:00",
+      "viewers": 980,
+      "payment": 2010000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "온담리빙",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "B",
+      "broadcastId": "OD-1151",
+      "name": "여름 침구 세트",
+      "startedAt": "2026-08-05 21:00",
+      "viewers": 1020,
+      "payment": 2240000,
+      "paymentChangeRate": 0.11442786069651742,
+      "viewersChangeRate": 0.04081632653061224,
+      "state": "발송가능",
+      "storeName": "온담리빙",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "B",
+      "broadcastId": "OD-1152",
+      "name": "수납 선반 신제품",
+      "startedAt": "2026-08-08 21:00",
+      "viewers": 1105,
+      "payment": 2390000,
+      "paymentChangeRate": 0.06696428571428571,
+      "viewersChangeRate": 0.08333333333333333,
+      "state": "발송가능",
+      "storeName": "온담리빙",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "C",
+      "broadcastId": "MF-0771",
+      "name": "반찬 6종 새벽특가",
+      "startedAt": "2026-08-03 19:00",
+      "viewers": 2430,
+      "payment": 5120000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "모아푸드",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "C",
+      "broadcastId": "MF-0772",
+      "name": "한우 국거리 한정",
+      "startedAt": "2026-08-06 19:00",
+      "viewers": 2510,
+      "payment": 5480000,
+      "paymentChangeRate": 0.0703125,
+      "viewersChangeRate": 0.03292181069958848,
+      "state": "발송가능",
+      "storeName": "모아푸드",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "C",
+      "broadcastId": "MF-0773",
+      "name": "아침 간편식 모음",
+      "startedAt": "2026-08-09 19:00",
+      "viewers": 2380,
+      "payment": 4960000,
+      "paymentChangeRate": -0.0948905109489051,
+      "viewersChangeRate": -0.05179282868525897,
+      "state": "발송가능",
+      "storeName": "모아푸드",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "D",
+      "broadcastId": "HK-0330",
+      "name": "무쇠팬 단독 구성",
+      "startedAt": "2026-08-02 20:30",
+      "viewers": 860,
+      "payment": 1740000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "하루키친",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "D",
+      "broadcastId": "HK-0331",
+      "name": "밀폐용기 12종",
+      "startedAt": "2026-08-05 20:30",
+      "viewers": 910,
+      "payment": 1880000,
+      "paymentChangeRate": 0.08045977011494253,
+      "viewersChangeRate": 0.05813953488372093,
+      "state": "발송가능",
+      "storeName": "하루키친",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "D",
+      "broadcastId": "HK-0332",
+      "name": "칼 세트 재입고",
+      "startedAt": "2026-08-08 20:30",
+      "viewers": 875,
+      "payment": 1690000,
+      "paymentChangeRate": -0.10106382978723404,
+      "viewersChangeRate": -0.038461538461538464,
+      "state": "발송가능",
+      "storeName": "하루키친",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "E",
+      "broadcastId": "SD-2210",
+      "name": "여름 원피스 마감전",
+      "startedAt": "2026-08-01 21:30",
+      "viewers": 1720,
+      "payment": 4260000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "소담패션",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "E",
+      "broadcastId": "SD-2211",
+      "name": "린넨 셔츠 3종",
+      "startedAt": "2026-08-04 21:30",
+      "viewers": 1650,
+      "payment": 3980000,
+      "paymentChangeRate": -0.06572769953051644,
+      "viewersChangeRate": -0.040697674418604654,
+      "state": "발송가능",
+      "storeName": "소담패션",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "E",
+      "broadcastId": "SD-2212",
+      "name": "가을 니트 예약",
+      "startedAt": "2026-08-07 21:30",
+      "viewers": 1480,
+      "payment": 980000,
+      "paymentChangeRate": -0.7537688442211056,
+      "viewersChangeRate": -0.10303030303030303,
+      "state": "보류",
+      "holdReason": "직전 회차 대비 결제금액 -75.4% (기준 -60%)",
+      "storeName": "소담패션",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "F",
+      "broadcastId": "PS-0455",
+      "name": "요가매트 기획",
+      "startedAt": "2026-08-03 20:00",
+      "viewers": 640,
+      "payment": 1120000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "필라스포츠",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "F",
+      "broadcastId": "PS-0456",
+      "name": "러닝화 시즌오프",
+      "startedAt": "2026-08-06 20:00",
+      "viewers": 720,
+      "payment": 1450000,
+      "paymentChangeRate": 0.29464285714285715,
+      "viewersChangeRate": 0.125,
+      "state": "발송가능",
+      "storeName": "필라스포츠",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "F",
+      "broadcastId": "PS-0457",
+      "name": "홈트 밴드 세트",
+      "startedAt": "2026-08-09 20:00",
+      "viewers": 690,
+      "payment": 1310000,
+      "paymentChangeRate": -0.09655172413793103,
+      "viewersChangeRate": -0.041666666666666664,
+      "state": "발송가능",
+      "storeName": "필라스포츠",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "G",
+      "broadcastId": "DP-0912",
+      "name": "강아지 사료 대용량",
+      "startedAt": "2026-08-02 19:30",
+      "viewers": 1130,
+      "payment": 2670000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "두리펫",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "G",
+      "broadcastId": "DP-0913",
+      "name": "고양이 모래 6팩",
+      "startedAt": "2026-08-05 19:30",
+      "viewers": 1080,
+      "payment": 2510000,
+      "paymentChangeRate": -0.0599250936329588,
+      "viewersChangeRate": -0.04424778761061947,
+      "state": "발송가능",
+      "storeName": "두리펫",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "G",
+      "broadcastId": "DP-0914",
+      "name": "펫 간식 모음전",
+      "startedAt": "2026-08-08 19:30",
+      "viewers": 1210,
+      "payment": 2830000,
+      "paymentChangeRate": 0.12749003984063745,
+      "viewersChangeRate": 0.12037037037037036,
+      "state": "발송가능",
+      "storeName": "두리펫",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "H",
+      "broadcastId": "CD-3301",
+      "name": "앰플 3종 세트",
+      "startedAt": "2026-08-01 22:00",
+      "viewers": 2040,
+      "payment": 6120000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "청담코스메틱",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "H",
+      "broadcastId": "CD-3302",
+      "name": "선크림 여름 특가",
+      "startedAt": "2026-08-04 22:00",
+      "viewers": 2180,
+      "payment": 6540000,
+      "paymentChangeRate": 0.06862745098039216,
+      "viewersChangeRate": 0.06862745098039216,
+      "state": "발송가능",
+      "storeName": "청담코스메틱",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "H",
+      "broadcastId": "CD-3303",
+      "name": "클렌징 대용량",
+      "startedAt": "2026-08-07 22:00",
+      "viewers": 1990,
+      "payment": 5870000,
+      "paymentChangeRate": -0.10244648318042814,
+      "viewersChangeRate": -0.0871559633027523,
+      "state": "발송가능",
+      "storeName": "청담코스메틱",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "I",
+      "broadcastId": "GG-0088",
+      "name": "실내 화분 모음",
+      "startedAt": "2026-08-03 18:30",
+      "viewers": 430,
+      "payment": 620000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "그린가든",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "I",
+      "broadcastId": "GG-0089",
+      "name": "흙·비료 세트",
+      "startedAt": "2026-08-06 18:30",
+      "viewers": 480,
+      "payment": 710000,
+      "paymentChangeRate": 0.14516129032258066,
+      "viewersChangeRate": 0.11627906976744186,
+      "state": "발송가능",
+      "storeName": "그린가든",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "I",
+      "broadcastId": "GG-0090",
+      "name": "다육이 기획전",
+      "startedAt": "2026-08-09 18:30",
+      "viewers": 455,
+      "payment": 660000,
+      "paymentChangeRate": -0.07042253521126761,
+      "viewersChangeRate": -0.052083333333333336,
+      "state": "발송가능",
+      "storeName": "그린가든",
+      "edition": "속보판"
+    },
+    {
+      "storeKey": "J",
+      "broadcastId": "MD-1201",
+      "name": "실버 반지 신상",
+      "startedAt": "2026-08-02 22:30",
+      "viewers": 780,
+      "payment": 2940000,
+      "paymentChangeRate": null,
+      "viewersChangeRate": null,
+      "state": "발송가능",
+      "storeName": "미담주얼리",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "J",
+      "broadcastId": "MD-1202",
+      "name": "진주 귀걸이 한정",
+      "startedAt": "2026-08-05 22:30",
+      "viewers": 820,
+      "payment": 3170000,
+      "paymentChangeRate": 0.0782312925170068,
+      "viewersChangeRate": 0.05128205128205128,
+      "state": "발송가능",
+      "storeName": "미담주얼리",
+      "edition": "확정판"
+    },
+    {
+      "storeKey": "J",
+      "broadcastId": "MD-1203",
+      "name": "목걸이 앵콜",
+      "startedAt": "2026-08-08 22:30",
+      "viewers": 760,
+      "payment": 2810000,
+      "paymentChangeRate": -0.11356466876971609,
+      "viewersChangeRate": -0.07317073170731707,
+      "state": "발송가능",
+      "storeName": "미담주얼리",
+      "edition": "속보판"
+    }
+  ],
+  "alerts": [
+    {
+      "at": "2026-08-10T03:38:33.586Z",
+      "kind": "구조변경",
+      "storeKey": "J",
+      "storeName": "미담주얼리",
+      "message": "방송 목록 화면에서 '방송ID', '시작시각', '시청자수', '결제금액' 열을 찾지 못했습니다. 열 이름이 바뀐 것으로 보입니다."
+    },
+    {
+      "at": "2026-08-10T03:38:33.586Z",
+      "kind": "수집실패",
+      "storeKey": "J",
+      "storeName": "미담주얼리",
+      "message": "3회 재시도 후 실패로 확정"
+    },
+    {
+      "at": "2026-08-10T03:38:31.201Z",
+      "kind": "구조변경",
+      "storeKey": "F",
+      "storeName": "필라스포츠",
+      "message": "방송 목록 화면에서 '방송ID', '시작시각', '시청자수', '결제금액' 열을 찾지 못했습니다. 열 이름이 바뀐 것으로 보입니다."
+    },
+    {
+      "at": "2026-08-10T03:38:31.201Z",
+      "kind": "수집실패",
+      "storeKey": "F",
+      "storeName": "필라스포츠",
+      "message": "3회 재시도 후 실패로 확정"
+    },
+    {
+      "at": "2026-08-10T03:38:30.631Z",
+      "kind": "검증실패",
+      "storeKey": "E",
+      "storeName": "소담패션",
+      "message": "SD-2212 직전 회차 대비 결제금액 -75.4% (기준 -60%)"
+    },
+    {
+      "at": "2026-08-10T03:38:29.431Z",
+      "kind": "구조변경",
+      "storeKey": "C",
+      "storeName": "모아푸드",
+      "message": "방송 목록 화면에서 '방송ID', '시작시각', '시청자수', '결제금액' 열을 찾지 못했습니다. 열 이름이 바뀐 것으로 보입니다."
+    },
+    {
+      "at": "2026-08-10T03:38:29.431Z",
+      "kind": "수집실패",
+      "storeKey": "C",
+      "storeName": "모아푸드",
+      "message": "3회 재시도 후 실패로 확정"
+    },
+    {
+      "at": "2026-08-10T03:38:28.240Z",
+      "kind": "검증실패",
+      "storeKey": "A",
+      "storeName": "라라뷰티",
+      "message": "LV-2403 직전 회차 대비 결제금액 -93.0% (기준 -60%)"
+    }
+  ],
+  "recipients": [
+    {
+      "storeKey": "A",
+      "brand": "라라뷰티",
+      "emails": [
+        "report@a-brand.example.com",
+        "ops@a-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "B",
+      "brand": "온담리빙",
+      "emails": [
+        "report@b-brand.example.com",
+        "ops@b-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "C",
+      "brand": "모아푸드",
+      "emails": [
+        "report@c-brand.example.com",
+        "ops@c-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "D",
+      "brand": "하루키친",
+      "emails": [
+        "report@d-brand.example.com",
+        "ops@d-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "E",
+      "brand": "소담패션",
+      "emails": [
+        "report@e-brand.example.com",
+        "ops@e-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "F",
+      "brand": "필라스포츠",
+      "emails": [
+        "report@f-brand.example.com",
+        "ops@f-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "G",
+      "brand": "두리펫",
+      "emails": [
+        "report@g-brand.example.com",
+        "ops@g-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "H",
+      "brand": "청담코스메틱",
+      "emails": [
+        "report@h-brand.example.com",
+        "ops@h-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "I",
+      "brand": "그린가든",
+      "emails": [
+        "report@i-brand.example.com",
+        "ops@i-brand.example.com"
+      ]
+    },
+    {
+      "storeKey": "J",
+      "brand": "미담주얼리",
+      "emails": [
+        "report@j-brand.example.com",
+        "ops@j-brand.example.com"
+      ]
+    }
+  ]
+}
